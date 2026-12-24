@@ -1,4 +1,4 @@
-FROM ghcr.io/freshrss/freshrss:1.31.0
+FROM ghcr.io/freshrss/freshrss:1.31.1
 LABEL maintainer="la3rence"
 
 RUN apt-get update && \
